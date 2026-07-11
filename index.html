@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        
+        document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light';
+    </script>
+</head>
+<body>
+    <div class="topbar">
+        <div class="topbar-controls">
+            <select id="currency-select" aria-label="Display currency" title="Change display currency"></select>
+            <button id="theme-toggle" aria-label="Toggle dark or light mode" title="Toggle theme">
+                <span class="icon-dark">☀</span><span class="icon-light">☾</span>
+            </button>
+        </div>
+    </div>
+    <div class="container">
+        <header>
+            <p class="app-label">MY WALLET</p>
+            <h1 id="balance">LKR 0</h1>
+            <p class="balance-label">Current Balance</p>
+            <div id="rates-note" class="rates-note"></div>
+        </header>
+
+        <div class="summary">
+            <div class="summary-card income-card">
+                    <p class="summary-title">Income</p>
+                    <p class="summary-amount" id="income">LKR 0</p>
+            </div>
+
+            <div class="summary-card expense-card">              
+                    <p class="summary-title">Expenses</p>
+                    <p class="summary-amount" id="expense">LKR 0</p>             
+            </div>
+        </div>
+
+        <div class="form-card">
+            <h2 class="section-title">Add Transaction</h2>
+            <div class="form">
+                <input type="text" id="description" placeholder="Description">
+                <input type="number" id="amount" placeholder="Amount" min="0">
+                <select id="tx-currency" aria-label="Transaction currency" title="Currency for this transaction"></select>
+                <select id="type">
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+                <button id="add-btn">Add</button>
+            </div>
+        </div>
+
+        <div class="transactions-section">           
+                <h2 class="section-title">Transactions</h2>                         
+            
+                <div id="transaction-list"></div>
+                <button id="clear-btn">Clear All</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
