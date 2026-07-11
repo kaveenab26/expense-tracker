@@ -42,34 +42,6 @@ A modern and responsive Expense Tracker built with HTML, CSS, and JavaScript. Tr
 * Switch currencies
 * Toggle dark/light theme
 
-## 📂 Project Structure
-
-expense-tracker/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
-
-## ⚙️ Installation
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/your-username/expense-tracker.git
-```
-
-2. Open the project folder
-
-```bash
-cd expense-tracker
-```
-
-3. Open `index.html` in your browser
-
-No additional setup is required.
-
 
 ## 👨‍💻 Author
 
