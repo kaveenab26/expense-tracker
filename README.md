@@ -2,6 +2,12 @@
 
 A modern and responsive Expense Tracker built with HTML, CSS, and JavaScript. Track your income and expenses, manage transactions, switch between multiple currencies, and view your financial balance in a clean and user-friendly interface.
 
+🔗 Live Demo
+
+Live Website: https://abexpense-tracker.netlify.app/
+
+GitHub Repository: https://github.com/kaveenab26/expense-tracker
+
 ## 🚀 Features
 
 * ✅ Add income and expense transactions
